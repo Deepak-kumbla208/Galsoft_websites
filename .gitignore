@@ -4,7 +4,7 @@ CLAUDE.local.md
 .claude/
 
 # Old samples and unrelated code, kept on this PC only
-Myshopza/reference/
+/reference/
 
 # Passwords and settings
 .env
@@ -19,8 +19,8 @@ Myshopza/reference/
 *.7z
 *.sql
 # These two MyShopza zips are kept in the repository on purpose
-!Myshopza/myshopza-website-2026-12-17.zip
-!Myshopza/old-site-before-rebuild.zip
+!Myshopza/2026-12-17/myshopza-website-2026-12-17.zip
+!Myshopza/2026-12-17/old-site-before-rebuild.zip
 
 # Customer and office files
 *.xlsx
