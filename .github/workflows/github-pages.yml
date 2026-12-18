@@ -1,0 +1,81 @@
+# Publishes the team's test links from main:
+#   https://deepak-kumbla208.github.io/Galsoft_websites/            (list of websites)
+#   https://deepak-kumbla208.github.io/Galsoft_websites/Myshopza/
+# These are for feedback only. The live websites are hosted elsewhere and are not touched by this.
+name: GitHub Pages test links
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "Myshopza/**"
+      - "!Myshopza/archive/**"
+      - ".github/workflows/github-pages.yml"
+  # Adds a "Run workflow" button on the Actions page.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: Myshopza/package-lock.json
+
+      - name: Build MyShopza
+        working-directory: Myshopza
+        env:
+          PAGES_BASE_PATH: /Galsoft_websites/Myshopza
+          NEXT_TELEMETRY_DISABLED: "1"
+        run: |
+          npm ci
+          npm run build
+
+      - name: Put the websites together
+        run: |
+          mkdir site
+          mv Myshopza/out site/Myshopza
+          cat > site/index.html <<'HTML'
+          <!doctype html>
+          <html lang="en">
+          <meta charset="utf-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1">
+          <meta name="robots" content="noindex, nofollow">
+          <title>Galsoft websites: test links</title>
+          <body style="font: 18px/1.6 system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem">
+          <h1>Galsoft websites: test links</h1>
+          <p>For team feedback only. These are not the live websites.</p>
+          <ul><li><a href="Myshopza/">MyShopza</a></li></ul>
+          </body>
+          </html>
+          HTML
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -5,6 +5,7 @@ import footerDoodles from "@/assets/brand/footer-doodles.svg";
 import logoWhite from "@/assets/brand/myshopza-logo-white.svg";
 import logo from "@/assets/brand/myshopza-logo.svg";
 import { Button } from "@/components/ds";
+import { withBase } from "@/lib/test-link";
 
 /** Page frame (development step 4): header, footer and the shared section band. */
 
@@ -51,7 +52,7 @@ export function SiteHeader({ nav = NAV, demoOnly = false, demoHref = "#contact" 
         <Logo />
         <nav aria-label="Main" className="hidden items-center gap-0.5 lg:flex xl:gap-1">
           {nav.map(([href, label]) => (
-            <a key={href} href={href} className="whitespace-nowrap rounded-pill px-2 py-2 text-[14px] font-semibold text-ink hover:bg-surface-sunken xl:px-4 xl:text-[15px]">
+            <a key={href} href={withBase(href)} className="whitespace-nowrap rounded-pill px-2 py-2 text-[14px] font-semibold text-ink hover:bg-surface-sunken xl:px-4 xl:text-[15px]">
               {label}
             </a>
           ))}
@@ -65,7 +66,7 @@ export function SiteHeader({ nav = NAV, demoOnly = false, demoHref = "#contact" 
             </summary>
             <nav aria-label="Mobile" className="absolute right-0 top-12 w-60 rounded-md border border-line bg-surface-raised p-2 shadow-card">
               {nav.map(([href, label]) => (
-                <a key={href} href={href} className="block rounded-sm px-4 py-2.5 text-[15px] font-semibold hover:bg-surface-sunken">
+                <a key={href} href={withBase(href)} className="block rounded-sm px-4 py-2.5 text-[15px] font-semibold hover:bg-surface-sunken">
                   {label}
                 </a>
               ))}
@@ -135,7 +136,7 @@ export function SiteFooter({ cols = FOOTER, demoHref = "#contact" }: { cols?: Fo
               Your store, your riders, your customers.
             </p>
             <a
-              href={demoHref}
+              href={withBase(demoHref)}
               className="group inline-flex w-fit items-center gap-2 rounded-pill bg-mango px-6 py-3 text-sm font-bold text-on-mango transition-colors hover:bg-[#ffc453]"
             >
               Book a demo
@@ -150,7 +151,7 @@ export function SiteFooter({ cols = FOOTER, demoHref = "#contact" }: { cols?: Fo
                 <ul className="flex flex-wrap gap-x-8 sm:gap-y-2">
                   {group.map(([href, label]) => (
                     <li key={label}>
-                      <a href={href} className="inline-block py-3 text-[15px] text-on-basil-deep-muted transition-colors hover:text-on-basil-deep sm:py-0">
+                      <a href={withBase(href)} className="inline-block py-3 text-[15px] text-on-basil-deep-muted transition-colors hover:text-on-basil-deep sm:py-0">
                         {label}
                       </a>
                     </li>

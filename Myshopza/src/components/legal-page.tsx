@@ -1,5 +1,6 @@
 import { SiteFooter, SiteHeader } from "@/components/site-frame";
 import { OpenTocOnDesktop } from "@/components/legal-toc";
+import { withBaseInHtml } from "@/lib/test-link";
 import "@/content/legal/legal.css";
 
 /**
@@ -34,7 +35,7 @@ export function LegalPage({ content }: { content: LegalContent }) {
       <SiteHeader nav={HOME_NAV} demoOnly demoHref="/#contact" />
       <main id="top">
         <div className="doc-hero">
-          <div dangerouslySetInnerHTML={{ __html: content.hero }} />
+          <div dangerouslySetInnerHTML={{ __html: withBaseInHtml(content.hero) }} />
         </div>
         <div className="doc-wrap">
           <div className="doc-grid">
@@ -42,12 +43,12 @@ export function LegalPage({ content }: { content: LegalContent }) {
               <div>
                 <details>
                   <summary>On this page</summary>
-                  <ol dangerouslySetInnerHTML={{ __html: content.toc }} />
+                  <ol dangerouslySetInnerHTML={{ __html: withBaseInHtml(content.toc) }} />
                 </details>
               </div>
             </nav>
             <OpenTocOnDesktop />
-            <article className="doc" dangerouslySetInnerHTML={{ __html: content.article }} />
+            <article className="doc" dangerouslySetInnerHTML={{ __html: withBaseInHtml(content.article) }} />
           </div>
         </div>
       </main>

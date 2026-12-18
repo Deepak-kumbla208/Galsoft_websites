@@ -13,7 +13,10 @@ const securityHeaders = [
   ...(isProd ? [{ key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" }] : []),
 ];
 
-const nextConfig: NextConfig = {
+// The team's test link on GitHub Pages is built as ready-made files in a subfolder (see src/lib/test-link.ts).
+const testLinkBase = process.env.PAGES_BASE_PATH;
+
+const serverConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   // 90 keeps the small text in the app screens on the products page sharp.
@@ -27,4 +30,13 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+// GitHub Pages has no server: no custom headers, redirects or image resizing.
+const testLinkConfig: NextConfig = {
+  reactStrictMode: true,
+  output: "export",
+  basePath: testLinkBase,
+  trailingSlash: true,
+  images: { unoptimized: true },
+};
+
+export default testLinkBase ? testLinkConfig : serverConfig;

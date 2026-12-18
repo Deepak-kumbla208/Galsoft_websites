@@ -64,6 +64,15 @@ npm run dev
 Open http://localhost:3000. The build downloads the three Google fonts, so it needs internet; once built, the site
 serves them itself.
 
+## Test link for the team
+
+https://deepak-kumbla208.github.io/Galsoft_websites/Myshopza/ always shows the latest `main`. It is for feedback only, is kept out of
+search results, and is not the live website. `.github/workflows/github-pages.yml` rebuilds it after every change to this folder on
+`main`; progress is on the repository's Actions page.
+
+GitHub Pages has no server and serves the site from a subfolder, so that build sets `PAGES_BASE_PATH`
+(`next.config.ts`, `src/lib/test-link.ts`). When writing a plain `<a href="/...">`, wrap the address in `withBase()`; `<Link>` needs nothing.
+
 ## Scripts
 
 | Command | What it does |
