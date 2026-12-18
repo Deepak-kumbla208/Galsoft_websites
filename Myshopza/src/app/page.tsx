@@ -19,6 +19,7 @@ import { Motion } from "@/components/products/motion";
 import { Problems } from "@/components/products/problems";
 import { Section, SiteFooter, SiteHeader } from "@/components/site-frame";
 import { CONTACT } from "@/lib/contact";
+import { TEST_LINK_BASE } from "@/lib/test-link";
 
 /**
  * The products page, built around real MyShopza screens with sample data (src/assets/screens).
@@ -40,8 +41,8 @@ const NAV = [
 ] as const;
 
 const FOOTER = [
-  ["Explore", [["#apps", "The platform"], ["#order", "One order"], ["#details", "In detail"]]],
-  ["MyShopza", [["#any-shop", "Any shop"], ["#brand", "Your brand"], ["#security", "Security"], ["#integrations", "Integrations"], ["#questions", "Questions"], ["#contact", "Book a demo"]]],
+  ["Explore", [["#apps", "Apps"], ["#order", "One order"], ["#details", "Features"]]],
+  ["MyShopza", [["#any-shop", "Who it's for"], ["#brand", "Your brand"], ["#security", "Security"], ["#integrations", "Integrations"], ["#questions", "FAQ"], ["#contact", "Book a demo"]]],
 ] as const;
 
 const FACTS = [
@@ -180,7 +181,7 @@ export default function ProductsPage() {
         <section className="pb-20 pt-28 md:pb-32 md:pt-40">
           <div id="apps" className={`scroll-mt-24 ${WIDE}`}>
             <div className="mb-8 grid justify-items-center gap-3">
-              <SectionHeader align="center" title="Two apps and a dashboard" />
+              <SectionHeader align="center" title="Three apps and a dashboard" />
               <ProofBadge icon={LayoutDashboard} value="1 dashboard" label="for all your stores" tint="text-[#b86e00]" />
             </div>
             <div data-reveal>
@@ -295,7 +296,7 @@ export default function ProductsPage() {
               <ProofBadge icon={Clock} value="20 min" label="to set up your store" tint="text-basil" />
             </div>
             <div data-reveal="right">
-              <DemoForm email={CONTACT.email} />
+              <DemoForm email={CONTACT.email} testSite={TEST_LINK_BASE !== ""} />
             </div>
           </div>
         </Section>

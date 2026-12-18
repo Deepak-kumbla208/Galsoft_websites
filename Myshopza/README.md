@@ -86,8 +86,9 @@ GitHub Pages has no server and serves the site from a subfolder, so that build s
 
 Strict per-request nonce Content-Security-Policy (`src/proxy.ts`: nothing from other origins), HSTS in production,
 `X-Frame-Options: DENY`, `nosniff`, and a Permissions-Policy that turns off camera, location, microphone and payment.
-The site has no tracking and no API calls. The demo form on the home page sends nothing itself: it opens the visitor's own
-email app with the message written.
+The site has no tracking. Its only call is the demo form on the home page, which posts to `public/contact.php`. That script emails
+support@myshopza.com, takes messages from its own website only, and accepts 5 an hour from one connection. It needs PHP, so it works on the
+live hosting. With `npm run dev` the form shows an error, and on the team's test link it says "Test site, message not sent".
 
 ## The earlier shop
 

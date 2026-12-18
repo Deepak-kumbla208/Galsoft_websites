@@ -18,8 +18,8 @@ export const HOME_NAV = [
 ] as const;
 
 const HOME_FOOTER = [
-  ["Explore", [["/#apps", "The platform"], ["/#order", "One order"], ["/#details", "In detail"]]],
-  ["MyShopza", [["/#any-shop", "Any shop"], ["/#brand", "Your brand"], ["/#security", "Security"], ["/#integrations", "Integrations"], ["/#questions", "Questions"]]],
+  ["Explore", [["/#apps", "Apps"], ["/#order", "One order"], ["/#details", "Features"]]],
+  ["MyShopza", [["/#any-shop", "Who it's for"], ["/#brand", "Your brand"], ["/#security", "Security"], ["/#integrations", "Integrations"], ["/#questions", "FAQ"]]],
 ] as const;
 
 /** One page's HTML from the export: the title band, the contents list items and the text. */

@@ -3,7 +3,7 @@ import { NextResponse, type NextRequest } from "next/server";
 /**
  * Per-request nonce Content-Security-Policy. Scripts run only when they carry this request's nonce
  * ('strict-dynamic' lets Next's own chunks load), so an injected <script> cannot execute.
- * The site calls no API and loads nothing from other origins.
+ * The site calls only its own /contact.php (the demo form) and loads nothing from other origins.
  */
 export function proxy(request: NextRequest) {
   const nonce = btoa(crypto.randomUUID());
