@@ -3,6 +3,9 @@ CLAUDE.md
 CLAUDE.local.md
 .claude/
 
+# Old samples and unrelated code, kept on this PC only
+Myshopza/reference/
+
 # Passwords and settings
 .env
 .env.*
