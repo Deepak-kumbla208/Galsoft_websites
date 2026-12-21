@@ -10,7 +10,7 @@ const source = "Galsoft main";
 const target = process.argv[2];
 if (!target) throw new Error("Give the output folder.");
 
-const LIVE_ONLY = /^(\.htaccess|README\.md|CLAUDE\.md|robots\.txt|sitemap\.xml|llms\.txt|google[0-9a-f]+\.html)$|\.php$|_tmp\d+$/;
+const LIVE_ONLY = /^(\.htaccess|README\.md|CHANGELOG\.md|CLAUDE\.md|robots\.txt|sitemap\.xml|llms\.txt|google[0-9a-f]+\.html)$|\.php$|_tmp\d+$/;
 cpSync(source, target, { recursive: true, filter: (file) => !LIVE_ONLY.test(basename(file)) });
 
 const ANALYTICS = /\s*<!-- Google tag[^>]*-->\s*<script[^>]*googletagmanager[^>]*><\/script>\s*<script>[\s\S]*?<\/script>/;

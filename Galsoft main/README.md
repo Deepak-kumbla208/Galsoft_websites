@@ -9,6 +9,11 @@ The website https://galsofttech.com: plain HTML, CSS and JavaScript, with no bui
 | `contact.php`, `career.php`, `product-form.php` | Send the three forms to info@galsofttech.com. They work on the live hosting only |
 | `.htaccess` | Redirects, caching and security headers on the live hosting |
 
+## Record every change
+
+Work on a branch, not on `main`. In the same branch, add a line to `CHANGELOG.md` with the date, what changed and *Live: not yet*. When it is
+uploaded to the live website, replace "not yet" with the date.
+
 ## Test link for the team
 
 https://deepak-kumbla208.github.io/Galsoft_websites/Galsoft-main/ shows the latest `main` and rebuilds after every change to this

@@ -64,6 +64,11 @@ npm run dev
 Open http://localhost:3000. The build downloads the three Google fonts, so it needs internet; once built, the site
 serves them itself.
 
+## Record every change
+
+Work on a branch, not on `main`. In the same branch, add a line to `CHANGELOG.md` with the date, what changed and *Live: not yet*. When it is
+uploaded to the live website, replace "not yet" with the date.
+
 ## Test link for the team
 
 https://deepak-kumbla208.github.io/Galsoft_websites/Myshopza/ always shows the latest `main`. It is for feedback only, is kept out of
