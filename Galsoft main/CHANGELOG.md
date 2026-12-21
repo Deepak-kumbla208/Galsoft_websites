@@ -5,6 +5,9 @@ This file is public: no passwords, hosting details or customer names.
 
 ## 21 December 2026
 
+- Home page and Contact page: the number of countries is now "4+" in both places (it was "5+" and "03"). *Live: not yet*
+- Home page, services: the web and mobile boxes are now the same size as the others, in one row with Product Development, with shorter names and text. *Live: not yet*
+- Home page, Industries We Serve: the 16 industries are now one row that moves by itself, instead of three fixed rows. *Live: not yet*
 - `.htaccess`: shorter comments, same rules. *Live: not yet (makes no difference to visitors)*
 
 ## 17 December 2026

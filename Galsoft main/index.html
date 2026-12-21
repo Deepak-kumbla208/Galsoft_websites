@@ -62,6 +62,24 @@
 
   <link rel="stylesheet" href="https://sachinchoolur.github.io/lightslider/dist/css/lightslider.css" />
   <link rel="stylesheet" href="assets/css/seo-fixes.css" type="text/css" media="all" />
+  <!-- Industries We Serve: one row that glides without stopping -->
+  <style>
+    /* the space on top is for the circles, which sit 17px above their box and would be cut off */
+    .industries-list { --shown: 6; overflow-x: auto; padding-top: 20px; }
+    .industries-track { display: flex; }
+    .industries-item { flex: 0 0 calc(100% / var(--shown)); }
+    .industries-item .single-service-box { padding-left: 5px; padding-right: 5px; }
+    .industries-list.is-gliding { overflow: hidden; touch-action: pan-y; user-select: none; }
+    /* 48s for one round of the 16 industries: a higher number is slower */
+    .industries-list.is-gliding .industries-track { animation: industries-glide 48s linear infinite; }
+    @keyframes industries-glide { to { transform: translateX(calc(-1600% / var(--shown))); } }
+    @media (max-width: 1199px) { .industries-list { --shown: 5; } }
+    @media (max-width: 991px) { .industries-list { --shown: 4; } }
+    @media (max-width: 767px) { .industries-list { --shown: 3; } }
+    @media (max-width: 575px) { .industries-list { --shown: 2; } }
+    /* "Manufacturing" is too wide for the smallest phones */
+    @media (max-width: 359px) { .industries-list .service-content h4 { font-size: 17px; } }
+  </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -1059,7 +1077,7 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-6 col-md-12 col-xl-6">
+        <div class="col-lg-6 col-md-12 col-xl-4">
           <div class="flip-box">
             <div class="flip-box-inner">
               <div class="flip-box-front">
@@ -1067,7 +1085,7 @@
                   <img src="assets/images/home-service-icon-2.png" alt="" width="70" height="70">
                 </div>
                 <div class="flip-box-content">
-                  <h4>Application Development - Web</h4>
+                  <h4>Web Development</h4>
                   <p>Developing custom web solutions with a focus on innovation and security.</p>
                   <div class="flip-box-button">
                     <a href="application-development-web.html">Read More<i class="fa-solid fa-angles-right"></i></a>
@@ -1079,7 +1097,7 @@
                   <img src="assets/images/home-service-icon-2.png" alt="" width="70" height="70">
                 </div>
                 <div class="flip-box-content">
-                  <h4>Application Development - Web</h4>
+                  <h4>Web Development</h4>
                   <p>Developing custom web solutions with a focus on innovation and security.</p>
                   <div class="flip-box-button">
                     <a href="application-development-web.html">Read More<i class="fa-solid fa-angles-right"></i></a>
@@ -1089,7 +1107,7 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-12 col-md-12 col-xl-6">
+        <div class="col-lg-6 col-md-12 col-xl-4">
           <div class="flip-box">
             <div class="flip-box-inner">
               <div class="flip-box-front">
@@ -1097,10 +1115,8 @@
                   <img src="assets/images/home-service-icon-3.png" alt="" width="70" height="70">
                 </div>
                 <div class="flip-box-content">
-                  <h4>Application Development - Mobile</h4>
-                  <p>At Galsoft Tech, we provide top-tier mobile development services
-                    that prioritize
-                    quality and user experience, delivering.</p>
+                  <h4>Mobile App Development</h4>
+                  <p>Top-tier mobile development services that prioritize quality and user experience.</p>
                   <div class="flip-box-button">
                     <a href="application-development-mobile.html">Read More<i class="fa-solid fa-angles-right"></i></a>
                   </div>
@@ -1111,10 +1127,8 @@
                   <img src="assets/images/home-service-icon-3.png" alt="" width="70" height="70">
                 </div>
                 <div class="flip-box-content">
-                  <h4>Application Development - Mobile</h4>
-                  <p>At Galsoft Tech, we provide top-tier mobile development services
-                    that prioritize
-                    quality and user experience, delivering.</p>
+                  <h4>Mobile App Development</h4>
+                  <p>Top-tier mobile development services that prioritize quality and user experience.</p>
                   <div class="flip-box-button">
                     <a href="application-development-mobile.html">Read More<i class="fa-solid fa-angles-right"></i></a>
                   </div>
@@ -1270,9 +1284,10 @@
           </div>
         </div>
       </div>
-      <div class="row">
+      <div class="industries-list">
+      <div class="industries-track">
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1286,7 +1301,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1300,7 +1315,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1314,7 +1329,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1328,7 +1343,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1342,7 +1357,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1356,7 +1371,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1370,7 +1385,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1384,7 +1399,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1398,7 +1413,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1412,7 +1427,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1426,7 +1441,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1440,9 +1455,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-0"></div>
-
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1456,7 +1469,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1470,7 +1483,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1484,7 +1497,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-6">
+        <div class="industries-item">
           <a href="#">
             <div class="single-service-box">
               <div class="service-icon">
@@ -1498,8 +1511,7 @@
           </a>
         </div>
 
-        <div class="col-lg-2 col-md-0"></div>
-
+      </div>
       </div>
     </div>
   </div>
@@ -1714,7 +1726,7 @@
         <div class="col-lg-4 col-md-4 col-sm-6">
           <div class="single-counter-box">
             <div class="counter-content">
-              <h4>5</h4>
+              <h4>4</h4>
               <span>+</span>
               <p>Countries </p>
             </div>
@@ -2175,6 +2187,44 @@
       ]
     });
 
+  </script>
+
+  <!-- Industries We Serve: one row that glides without stopping -->
+  <script>
+    (function () {
+      // Stands still for visitors who turned animations off on their device; they can still scroll the row.
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var list = document.querySelector('.industries-list');
+      var track = list.querySelector('.industries-track');
+      var items = Array.from(track.children);
+      // A second copy of the row follows the first, so there is never a gap.
+      items.forEach(function (item) {
+        var copy = item.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        copy.querySelector('a').tabIndex = -1;
+        track.appendChild(copy);
+      });
+      list.classList.add('is-gliding');
+      var glide = track.getAnimations()[0];
+      var round = glide.effect.getTiming().duration;
+      var lastX = null, dragged = 0;
+
+      // Pauses under the mouse or finger, and can be dragged or swiped.
+      list.addEventListener('pointerenter', function () { glide.pause(); });
+      list.addEventListener('pointerleave', function () { lastX = null; glide.play(); });
+      list.addEventListener('pointerdown', function (e) { lastX = e.clientX; dragged = 0; });
+      list.addEventListener('pointerup', function () { lastX = null; });
+      list.addEventListener('pointermove', function (e) {
+        if (lastX === null) return;
+        var width = track.children[items.length].offsetLeft - items[0].offsetLeft;
+        var time = glide.currentTime + (lastX - e.clientX) / width * round;
+        glide.currentTime = (time % round + round) % round;
+        dragged += Math.abs(lastX - e.clientX);
+        lastX = e.clientX;
+      });
+      list.addEventListener('dragstart', function (e) { e.preventDefault(); });
+      list.addEventListener('click', function (e) { if (dragged > 5) e.preventDefault(); });
+    })();
   </script>
 
   <script>
