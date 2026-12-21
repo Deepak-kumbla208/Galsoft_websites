@@ -5,6 +5,10 @@ This file is public: no passwords, hosting details or customer names.
 
 ## 21 December 2026
 
+- Contact page: added the full address and phone number of the Singapore office. Each office now shows its own number, instead of one "Call" row. *Live: not yet*
+- All pages, Services menu: related services are now next to each other (development, then cloud, then data and AI). *Live: not yet*
+- Careers page: added the logo and menu that were missing on phones and tablets. *Live: not yet*
+- All pages: the Facebook, Instagram and LinkedIn buttons are on the right side of the screen instead of the left. *Live: not yet*
 - Home page and Contact page: the number of countries is now "4+" in both places (it was "5+" and "03"). *Live: not yet*
 - Home page, services: the web and mobile boxes are now the same size as the others, in one row with Product Development, with shorter names and text. *Live: not yet*
 - Home page, Industries We Serve: the 16 industries are now one row that moves by itself, instead of three fixed rows. *Live: not yet*
