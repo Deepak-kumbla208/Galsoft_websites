@@ -1,0 +1,50 @@
+# For the main folder of galsofttech.com on the hosting. If an .htaccess is already there, keep a backup and
+# keep its lines below these. Test the site right after uploading.
+
+RewriteEngine On
+
+# 0a. Leave the tidco-varapatti project untouched (no redirects, no blocking)
+RewriteRule ^tidco-varapatti(/|$) - [L]
+
+# 0b. Let SSL certificate renewal (AutoSSL / Let's Encrypt) through untouched
+RewriteRule ^\.well-known/ - [L]
+
+# 1. Never serve leftover archives, logs or Windows thumbnail files (403 Forbidden)
+RewriteRule \.(zip|rar|7z|tar|gz|sql|bak|old|log)$ - [F,NC]
+RewriteRule (^|/)(error_log|Thumbs\.db)$ - [F,NC]
+
+# 2. One canonical address: https + no www, in a single 301 hop
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://galsofttech.com%{REQUEST_URI} [L,R=301]
+
+# 3. /index.html -> /  (only when index.html is typed/linked, so no loop)
+RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
+RewriteRule ^index\.html$ https://galsofttech.com/ [L,R=301]
+
+# 4-5. Headers, compression and caching for the Galsoft pages only (not tidco-varapatti)
+<If "%{REQUEST_URI} !~ m#^/tidco-varapatti(/|$)#">
+  <IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+    # HSTS is left off on purpose: it would apply to the whole domain, tidco-varapatti included.
+    # Header always set Strict-Transport-Security "max-age=31536000"
+  </IfModule>
+  <IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+  </IfModule>
+  <IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType text/html "access plus 0 seconds"
+  </IfModule>
+</If>

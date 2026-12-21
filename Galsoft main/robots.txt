@@ -1,0 +1,24 @@
+# Upload as  robots.txt  in the site root  ->  https://galsofttech.com/robots.txt
+# Default below: every search engine and AI search/assistant crawler may read the site;
+# only the three form-handler scripts are excluded. Upload 07-sitemap.xml as /sitemap.xml first.
+
+User-agent: *
+Allow: /
+Disallow: /contact.php
+Disallow: /career.php
+Disallow: /product-form.php
+
+Sitemap: https://galsofttech.com/sitemap.xml
+
+# ---- OPTIONAL (business decision, leave commented unless management decides) ----
+# To opt out of AI *model training* while staying visible in AI *search* answers,
+# remove the leading "# " from these lines. Search crawlers (Googlebot, Bingbot,
+# OAI-SearchBot, Claude-SearchBot, PerplexityBot) are not affected.
+# User-agent: GPTBot
+# Disallow: /
+# User-agent: Google-Extended
+# Disallow: /
+# User-agent: CCBot
+# Disallow: /
+# User-agent: ClaudeBot
+# Disallow: /

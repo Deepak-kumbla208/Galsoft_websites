@@ -1,0 +1,839 @@
+/* Generated: lets demoted headings (h1 -> h2.h1x) and the promoted page heading (h4 -> h1.h4x)
+   keep exactly the look they had. Loaded last on every page. */
+/* from bootstrap.min.css */
+h2.h1x{margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--bs-heading-color);}
+h2.h1x{font-size: calc(1.375rem + 1.5vw);}
+@media (min-width: 1200px){
+h2.h1x{font-size: 2.5rem;}
+}
+/* from owl.carousel.min.css */
+/* from animate.css */
+/* from animated-text.css */
+/* from all.min.css */
+/* from theme-default.css */
+h2.h1x{color: #041424;
+    font-family: "Poppins", serif;
+    font-style: normal;
+    margin-bottom: 0;
+    margin-top: 11px;
+    line-height: 1.2;
+    font-weight: 300;
+    -webkit-transition: .5s;
+    transition: .5s;
+    font-size: 36px;
+    -webkit-font-smoothing: antialiased;}
+h2.h1x a{color: inherit;
+    -webkit-transition: .5s;
+    transition: .5s;}
+h2.h1x{font-size: 50px;}
+.white h2.h1x{color: #fff;}
+/* from meanmenu.min.css */
+/* from owl.transitions.css */
+/* from bootstrap-icons.css */
+/* from style.css */
+.style-one .hero-content h2.h1x{font-size: 74px;
+    color: #fff;
+    font-weight: 700;
+    line-height: 66px;
+    text-transform: uppercase;}
+.style-one.section-title h2.h1x{font-size: 45px;
+    margin: 8px 0 0;
+    line-height: 1;}
+.service-area .style-one.section-title h2.h1x{color: #fff;}
+.style-two .hero-content h2.h1x{font-size: 70px;
+    text-transform: uppercase;
+    color: #ffffff;
+    line-height: 74px;
+    font-weight: 700;}
+.style-two.section-title h2.h1x{font-size: 45px;
+    color: #041424;
+    font-weight: 400;
+    line-height: 55px;}
+.style-two.service-area .section-title h2.h1x{color: #fff;}
+.style-two .service-number h2.h1x{background: #E6EEFB;
+    position: absolute;
+    right: 0;
+    top: 33px;
+    transition: 0.5s;
+    font-size: 26px;
+    line-height: 50px;
+    color: var(--secondary-color);
+    font-weight: 600;
+    
+    padding: 0 14px 0 28px;
+    border-radius: 30px 0 0 30px;
+    margin: 0;}
+.style-two .portfolio-number h2.h1x{font-size: 76px;
+    font-weight: 700;
+    
+    transition: .3s;
+    position: relative;
+    margin: 0 16px 0 0;
+    color: transparent;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #DADDDF;}
+.style-two .single-portfolio-box:hover .portfolio-number h2.h1x{-webkit-text-stroke-color: #0B59D7;}
+.style-two.working-proces-area .section-title h2.h1x{font-size: 42px;
+    color: #ffff;
+    font-weight: 700;
+    line-height: 40px;}
+.style-two.video-area .section-title h2.h1x{color: #fff;}
+.style-two.pricing-area .section-title h2.h1x{color: #fff;}
+.style-three .hero-content h2.h1x{font-size: 66px;
+    text-transform: capitalize;
+    color: #ffffff;
+    line-height: 66px;
+    font-weight: 700;}
+.style-three.portfolio-area .section-title h2.h1x{color: #ffff;}
+.style-three.contact-area-info .contact-content h2.h1x{font-size: 42px;
+    color: #fff;
+    font-weight: 700;
+    margin-top: 27px;}
+.style-three .pricing-content h2.h1x{letter-spacing: 1px;
+    font-size: 50px;
+    margin: 0;}
+.style-three .single-pricing-box.two .pricing-content h2.h1x{color: #fff;}
+.style-three.subscribe-area .section-title.left h2.h1x{color: #fff;}
+.inner-style.section-title.left h2.h1x{color: var(--third-color);
+    font-size: 50px;
+    font-weight: 300;
+    line-height: 58px;}
+.inner-style.section-title.center h2.h1x{font-size: 45px;
+    font-weight: 300;
+    line-height: 40px;}
+.inner-style .pricing-head-content h2.h1x{font-size: 32px;
+    color: #041424;
+    margin: 0 0 4px;}
+.inner-style .pricing-rate h2.h1x{font-size: 55px;
+    color: #041424;
+    margin: 0 0 16px;}
+.style-foure .hero-content h2.h1x{font-size: 66px;
+    line-height: 65px;
+    color: #ffffff;
+    font-weight: 700;}
+.section-title.style-foure h2.h1x.section-main-title{font-size: 46px;
+    line-height: 45px;
+    color: #041424;
+    font-weight: 700;}
+.counter-area.style-foure .section-title.style-foure h2.h1x.section-main-title{color: #fff;}
+.team-area.style-foure .section-title.style-foure h2.h1x.section-main-title{color: #fff;}
+.about-area.style-foure .counter-number h2.h1x{background: #000049;
+    font-size: 60px;
+    color: #ffffff;
+    font-weight: 700;
+    
+    padding: 16px 27px 12px;}
+.counter-area.style-foure .counter-number-tow h2.h1x{display: inline-block;
+    font-size: 70px;
+    line-height: 56px;
+    color: #ffffff;
+    font-weight: 700;}
+.work-area.style-foure a h2.h1x.work-title{display: inline;
+    font-size: 24px;
+    line-height: 26px;
+    color: #ffffff;
+    font-weight: 600;
+    
+    margin-top: 0;}
+.project-area.style-foure h2.h1x.project-number{font-size: 24px;
+    color: #ffffff;
+    font-weight: 600;
+    
+    height: 75px;
+    width: 75px;
+    line-height: 75px;
+    text-align: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    position: relative;
+    z-index: 1;
+    margin-bottom: 27px;
+    margin-top: 0;}
+.project-area.style-foure h2.h1x.project-number::before{position: absolute;
+    content: "";
+    height: 55px;
+    width: 55px;
+    border: 1px dashed #fff;
+    left: 14%;
+    top: 14%;
+    border-radius: 50%;
+    -webkit-animation-name: rotateme;
+    -webkit-animation-duration: 15s;
+    -webkit-animation-iteration-count: infinite;
+    animation-iteration-count: infinite;
+    -webkit-animation-timing-function: linear;
+    animation-timing-function: linear;}
+.section-title h2.h1x .word{color: var(--primary-color);}
+.section-title h2.h1x span{color: var(--fourth-color);}
+.contact-area-info .style-one.section-title h2.h1x{color: #fff !important;}
+.product-section .style-one.section-title h2.h1x{color: #fff;}
+.about-wwa-cnt h2.h1x{margin-top: 20px !important;
+    font-size: 40px !important;}
+.first-content h2.h1x{color: var(--primary-color);
+          font-weight: 500;
+          padding-bottom: 10px;}
+@media only screen and (min-width:320px) and (max-width:767px){
+.first-content h2.h1x{font-size: 30px;}
+}
+.breadcumb-content ul li h2.h1x{color: #fff;
+          font-weight: 600;}
+/* from responsive.css */
+@media (min-width: 1300px) and (max-width: 1399px){
+.style-two.section-title h2.h1x{font-size: 38px;}
+.style-three.subscribe-area .section-title.left h2.h1x{color: #fff;
+    font-size: 35px;}
+.about-area.style-foure .counter-number h2.h1x{padding: 16px 12px 12px;}
+.counter-area.style-foure .counter-number-tow h2.h1x{font-size: 55px;}
+.section-title.style-foure h2.h1x.section-main-title{font-size: 45px;}
+}
+@media (min-width: 1200px) and (max-width: 1299px){
+.style-two.section-title h2.h1x{font-size: 38px;}
+.style-three.subscribe-area .section-title.left h2.h1x{color: #fff;
+    font-size: 35px;}
+.about-area.style-foure .counter-number h2.h1x{padding: 16px 12px 12px;}
+.counter-area.style-foure .counter-number-tow h2.h1x{font-size: 55px;}
+.section-title.style-foure h2.h1x.section-main-title{font-size: 45px;}
+}
+@media (min-width: 992px) and (max-width: 1199px){
+.style-one .hero-content h2.h1x{font-size: 55px;
+    line-height: 55px;}
+.style-one.section-title h2.h1x{font-size: 34px;}
+.style-two .hero-content h2.h1x{font-size: 56px;
+    line-height: 56px;}
+.style-two.section-title h2.h1x{font-size: 30px;
+    line-height: 26px;}
+.style-two .portfolio-number h2.h1x{font-size: 50px;}
+.inner-style.section-title.left h2.h1x{font-size: 32px;
+    line-height: 34px;}
+.style-three.subscribe-area .section-title.left h2.h1x{color: #fff;
+    font-size: 26px;
+    line-height: 30px;}
+.about-area.style-foure .counter-number h2.h1x{padding: 16px 12px 12px;}
+.counter-area.style-foure .counter-number-tow h2.h1x{font-size: 45px;}
+.section-title.style-foure h2.h1x.section-main-title{font-size: 36px;
+	line-height: 35px;}
+}
+@media (min-width: 768px) and (max-width: 991px){
+.style-one .hero-content h2.h1x{font-size: 50px;
+    line-height: 50px;}
+.style-one.section-title h2.h1x{font-size: 40px;}
+.style-foure .hero-content h2.h1x{font-size: 56px;
+	line-height: 53px;}
+.counter-area.style-foure .counter-number-tow h2.h1x{display: inline-block;
+	font-size: 56px;}
+}
+@media (min-width: 600px) and (max-width: 767px){
+.style-one .hero-content h2.h1x{font-size: 40px;
+    line-height: 46px;}
+.style-one.section-title h2.h1x{font-size: 30px;}
+.style-two .hero-content h2.h1x{font-size: 50px;
+    line-height: 55px;}
+.style-two.section-title h2.h1x{font-size: 36px;
+    line-height: 38px;}
+.style-two.working-proces-area .section-title h2.h1x{font-size: 34px;}
+.style-three .hero-content h2.h1x{font-size: 50px;
+    line-height: 55px;}
+.style-three.subscribe-area .section-title.left h2.h1x{color: #fff;
+    font-size: 36px;}
+.inner-style.section-title.center h2.h1x{font-size: 38px;
+    line-height: 38px;}
+.style-foure .hero-content h2.h1x{font-size: 48px;
+	line-height: 49px;}
+.section-title.style-foure h2.h1x.section-main-title{font-size: 38px;
+	line-height: 39px;}
+.counter-area.style-foure .counter-number-tow h2.h1x{display: inline-block;
+	font-size: 56px;}
+}
+@media (min-width: 480px) and (max-width: 599px){
+.style-one .hero-content h2.h1x{font-size: 40px;
+    line-height: 46px;}
+.style-one.section-title h2.h1x{font-size: 26px;}
+.style-two .hero-content h2.h1x{font-size: 44px;
+    line-height: 46px;}
+.style-two.section-title h2.h1x{font-size: 30px;
+    line-height: 30px;}
+.style-two.working-proces-area .section-title h2.h1x{font-size: 34px;}
+.style-three .hero-content h2.h1x{font-size: 44px;
+    line-height: 46px;}
+.inner-style.section-title.left h2.h1x{font-size: 30px;
+    line-height: 30px;}
+.style-three.subscribe-area .section-title.left h2.h1x{color: #fff;
+    font-size: 28px;}
+.inner-style.section-title.center h2.h1x{font-size: 34px;
+    line-height: 30px;}
+.style-foure .hero-content h2.h1x{font-size: 38px;
+	line-height: 39px;}
+.section-title.style-foure h2.h1x.section-main-title{font-size: 31px;
+	line-height: 33px;}
+.counter-area.style-foure .counter-number-tow h2.h1x{display: inline-block;
+	font-size: 56px;}
+}
+@media (min-width: 320px) and (max-width: 479px){
+.style-one .hero-content h2.h1x{font-size: 24px;
+    line-height: 25px;}
+.style-one.section-title h2.h1x{font-size: 18px;
+    line-height: initial;}
+.style-two .hero-content h2.h1x{font-size: 28px;
+    line-height: 30px;}
+.style-two.section-title h2.h1x{font-size: 19px;
+    line-height: 20px;}
+.style-two .portfolio-number h2.h1x{font-size: 44px;}
+.style-two.working-proces-area .section-title h2.h1x{font-size: 34px;}
+.style-three .hero-content h2.h1x{font-size: 32px;
+    line-height: 32px;}
+.inner-style.section-title.left h2.h1x{font-size: 21px;
+    line-height: 35px;}
+.style-three.contact-area-info .contact-content h2.h1x{font-size: 26px;}
+.style-three.subscribe-area .section-title.left h2.h1x{color: #fff;
+    font-size: 20px;
+    line-height: 20px;}
+.inner-style.section-title.center h2.h1x{font-size: 23px;
+    line-height: initial;}
+.style-foure .hero-content h2.h1x{font-size: 25px;
+	line-height: 20px;}
+.section-title.style-foure h2.h1x.section-main-title{font-size: 20px;
+	line-height: 18px;}
+.counter-area.style-foure .counter-number-tow h2.h1x{display: inline-block;
+	font-size: 40px;}
+}
+/* from coustom-animation.css */
+/* from slick.css */
+/* from slick.css */
+/* from product.css */
+/* from bootstrap.min.css */
+h1.h4x{margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--bs-heading-color);}
+h1.h4x{font-size: calc(1.275rem + 0.3vw);}
+@media (min-width: 1200px){
+h1.h4x{font-size: 1.5rem;}
+}
+/* from owl.carousel.min.css */
+/* from animate.css */
+/* from animated-text.css */
+/* from all.min.css */
+/* from theme-default.css */
+h1.h4x{color: #041424;
+    font-family: "Poppins", serif;
+    font-style: normal;
+    margin-bottom: 0;
+    margin-top: 11px;
+    line-height: 1.2;
+    font-weight: 300;
+    -webkit-transition: .5s;
+    transition: .5s;
+    font-size: 36px;
+    -webkit-font-smoothing: antialiased;}
+h1.h4x a{color: inherit;
+    -webkit-transition: .5s;
+    transition: .5s;}
+h1.h4x{font-size: 24px;}
+.white h1.h4x{color: #fff;}
+/* from meanmenu.min.css */
+/* from owl.transitions.css */
+/* from bootstrap-icons.css */
+/* from style.css */
+.style-one .hero-content h1.h4x{font-size: 25px;
+    font-weight: 600;
+    color: #fff;
+    text-transform: uppercase;
+    margin: 0 0 21px;}
+.style-one .flip-box-content h1.h4x{font-size: 21px;
+    font-weight: 500;
+    margin: 15px 0 8px;}
+.style-one .flip-box-back .flip-box-content h1.h4x{color: #fff !important;}
+.style-one .about-icon-box-content h1.h4x{font-size: 21px;
+    font-weight: 700;
+    margin: 0 0 7px 0;}
+.style-one .about-author-content h1.h4x{font-size: 19px;
+    font-weight: 600;
+    margin: 0 0 0px 0;}
+.style-one.section-title h1.h4x{font-size: 17px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--fouth-color);
+    padding: 0 0 0 21px;
+    position: relative;
+    display: inline-block;}
+.style-one.section-title h1.h4x:before{position: absolute;
+    left: 0;
+    top: 0;
+    width: 10px;
+    height: 10px;
+    background: var(--fourth-color);
+    content: "";
+    top: 5px;
+    border-radius: 100%;}
+.team-area .section-title h1.h4x::before{position: absolute;
+    left: 0;
+    top: 0;
+    width: 10px;
+    height: 10px;
+    background: var(--secondary-color);
+    content: ".";
+    top: 5px;
+    border-radius: 100%;}
+.style-one.service-area .flip-box-content h1.h4x{color: #fff;
+    font-size: 20px;}
+.style-one .process-content h1.h4x{color: var(--third-color);
+    font-weight: 500;
+    font-size: 23px;
+    margin: 30px 0 10px;}
+.style-one .contact-content h1.h4x{color: #fff;
+    font-size: 38px;
+    margin: 0 0 27px;}
+.style-one .team-bio h1.h4x{font-size: 22px;
+    padding: 0 0 4px;
+    color: #fff;}
+.style-one .testi-author h1.h4x{font-size: 24px;
+    margin: 53px 0 5px;
+    font-weight: 600;
+    position: relative;}
+.style-one .testi-author h1.h4x:before{position: absolute;
+    content: "";
+    width: 28px;
+    height: 2px;
+    left: 0;
+    right: 0;
+    top: -25px;
+    background: #0B59D7;
+    margin: auto;}
+.style-one .footer-widget-title h1.h4x{color: #fff;
+    font-size: 25px;
+    font-weight: 500;
+    margin: 0 0 26px;}
+.style-two .hero-content h1.h4x{margin: 0 0 3px;
+    font-size: 19px;
+    line-height: 45px;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-weight: 500;}
+.style-two .feature-content h1.h4x{transition: .5s;
+    padding: 35px 0 13px 0;
+    font-size: 26px;
+    color: #041424;
+    font-weight: 700;
+    
+    text-align: center;}
+.style-two .single-feature-box:hover .feature-content h1.h4x{color: #fff;}
+.style-two .about-counter-title h1.h4x{font-size: 56px;
+    color: #ffffff;
+    font-weight: 700;
+    position: relative;
+    padding: 0 0 16px 0;
+    display: inline-block;}
+.style-two .about-counter-title h1.h4x:before{position: absolute;
+    content: "";
+    width: 26px;
+    height: 2px;
+    left: 24px;
+    bottom: 4px;
+    background: #fff;}
+.style-two .about-icon-box-content h1.h4x{margin: 0;
+    font-size: 22px;
+    font-weight: 600;}
+.style-two.section-title h1.h4x{font-size: 18px;
+    color: var(--secondary-color);
+    font-weight: 600;
+    margin: 0 0 24px;}
+.style-two .service-content h1.h4x{font-size: 26px;
+    line-height: 50px;
+    color: #041424;
+    font-weight: 700;
+    margin: 16px 0 12px 0;
+    transition: 0.5s;}
+.style-two .single-services-box:hover .service-content h1.h4x{color: #fff;}
+.style-two .team-content h1.h4x{font-size: 24px;
+    font-weight: 600;
+    margin: 0 0 4px;
+    transition: 0.5s;}
+.style-two .single-team-box:hover .team-content h1.h4x{color: #fff;}
+.style-two .counter-content h1.h4x{font-size: 56px;
+    color: #fff;
+    font-weight: 700;
+    display: inline-block;}
+.style-two .process-content h1.h4x{font-size: 23px;
+    color: #fff;
+    margin: 20px 0 10px;
+    transition: .5s;}
+.style-two .contact-info-content h1.h4x{font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    padding: 0 0 11px 0;
+    transition: 0.5s;}
+.style-two .contact-info-box:hover .contact-info-content h1.h4x{color: #fff;}
+.style-two h1.h4x.pricing{color: #fff !important;
+    font-size: 40px;
+    font-weight: 600;
+    position: absolute;
+    right: 25px;
+    top: 45px;
+    margin: 0;}
+.style-two h1.h4x.pricing span{font-size: 18px;}
+.style-two .pricing-title h1.h4x{margin: 0;
+    font-size: 28px;
+    color: #ffff;
+    font-weight: 600;}
+.single-pricing-box.two h1.h4x.pricing{color: #041424 !important;}
+.single-pricing-box.two h1.h4x.pricing span{color: #041424;}
+.single-pricing-box.two .pricing-title h1.h4x{color: #041424;}
+.style-three .hero-content h1.h4x{margin: 0 0 0px;
+    font-size: 20px;
+    line-height: 40px;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-weight: 500;}
+.style-three .feature-content h1.h4x{font-size: 24px;
+    font-weight: 600;
+    margin: 32px 0 15px;
+    transition: 0.5s;}
+.style-three .single-feature-box:hover .feature-content h1.h4x{color: #fff;}
+.style-three .about-award-content h1.h4x{font-size: 20px;
+    font-weight: 600;
+    margin: 0;
+    border-bottom: 2px solid #222;
+    padding: 0 0 6px;}
+.style-three .about-phone-content h1.h4x{font-size: 24px;
+    margin: 0;
+    font-weight: 600;}
+.style-three .service-content h1.h4x{font-size: 26px;
+    color: var(--third-color);
+    font-weight: 500;
+    
+    margin: 21px 0 0;}
+.style-three .counter-content h1.h4x{font-size: 50px;
+    color: #ffffff;
+    font-weight: 700;
+    margin: 0;
+    display: inline-block;}
+.style-three .portfolio-content h1.h4x{font-size: 18px;
+    color: var(--secondary-color);
+    font-weight: 500;
+    margin: 0 0 11px;}
+.style-three .testi-author-content h1.h4x{font-size: 22px;
+    font-weight: 600;
+    margin: 17px 0 0px;}
+.style-three .pricing-content h1.h4x{font-size: 26px;
+    font-weight: 600;
+    margin: 29px 0 5px;}
+.style-three .single-pricing-box.two .pricing-content h1.h4x{color: #fff;}
+.style-three .process-content h1.h4x{display: inline-block;
+    margin: 0 0 9px;
+    font-size: 26px;
+    font-weight: 600;}
+.style-three .contact-contetn h1.h4x{color: var(--third-color);
+    font-size: 36px;
+    margin: 0 0 35px;}
+.style-three .info-content h1.h4x{color: #fff;
+    font-size: 30px;
+    margin: 0;}
+.style-three .contact-info-content h1.h4x{font-size: 20px;
+    color: #ffffff;
+    font-weight: 600;
+    margin: 1px 0 0;}
+.breadcumb-content h1.h4x{font-size: 50px;
+    color: #fff;
+    line-height: 65px;}
+.inner-style-one .about-award-content h1.h4x{font-size: 20px;
+    color: #fff;
+    font-weight: 600;
+    margin: 0 0 4px;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 6px;}
+.inner-style-one .about-counter-content h1.h4x{color: #fff;
+    font-size: 45px;
+    display: inline-block;
+    font-weight: 700;}
+.inner-style-one .about-number h1.h4x{font-size: 22px;
+    font-weight: 600;
+    color: var(--secondary-color);
+    border: 2px solid var(--secondary-color);
+    width: 65px;
+    height: 65px;
+    text-align: center;
+    border-radius: 50%;
+    line-height: 65px;}
+.inner-style-one .about-text-content h1.h4x{font-size: 24px;
+    margin: 0 0 0;
+    font-weight: 600;}
+.inner-style.section-title.left h1.h4x{font-size: 20px;
+    color: var(--fourth-color);
+    font-weight: 500;
+    margin: 0 0 17px;}
+.inner-style.section-title.center h1.h4x{font-size: 18px;
+    color: var(--fourth-color);
+    font-weight: 600;
+    margin: 0 0 17px;}
+.inner-style-one .testi-author h1.h4x{font-size: 24px;
+    margin: 53px 0 5px;
+    font-weight: 600;
+    position: relative;}
+.inner-style-one .testi-author h1.h4x:before{position: absolute;
+    content: "";
+    width: 28px;
+    height: 2px;
+    left: 0;
+    right: 0;
+    top: -25px;
+    background: #0B59D7;
+    margin: auto;}
+.inner-style-two .about-box-content h1.h4x{font-weight: 600;
+    margin: 0;
+    font-size: 22px;}
+.inner-style .service-content h1.h4x{font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 14px;}
+.inner-style a:hover .service-content h1.h4x{color: var(--primary-color);}
+.project-details-content h1.h4x{font-size: 36px;
+    margin-bottom: 17px;}
+.project-details-list-item h1.h4x{color: var(--third-color);
+    font-size: 28px;}
+.inner-style .project-content h1.h4x{font-size: 18px;
+    margin: 0 0 12px;
+    transition: 0.5s;
+    color: var(--secondary-color);
+    font-weight: 600;}
+.inner-style .single-project-box:hover .project-content h1.h4x{color: var(--secondary-color);}
+h1.h4x.services-details-title{color: var(--fourth-color);
+    font-size: 36px;
+    margin-bottom: 10px;}
+.service-details-box-content h1.h4x{font-size: 22px;
+    font-weight: 700;
+    margin: 0 0 11px;}
+.services-details-area .benifits-content h1.h4x{font-size: 24px;
+    margin: 0;
+    margin-bottom: 14px;
+    font-weight: 500;
+    color: var(--primary-color);}
+.widget-sidber-content h1.h4x{font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 46px;
+    position: relative;}
+.widget-sidber-content h1.h4x:before{position: absolute;
+    content: "";
+    width: 29px;
+    height: 2px;
+    left: 0;
+    bottom: -8px;
+    background: var(--secondary-color);}
+h1.h4x.blog-details-title{font-size: 32px;
+    margin: 12px 0 19px;}
+.blog-details-comment-title h1.h4x{font-size: 28px;
+    margin: 0 0 28px;}
+.blog-details-contact-title h1.h4x{font-size: 23px;
+    font-weight: 600;
+    padding-bottom: 31px;}
+.inner-style .careers-content h1.h4x{color: #041424;
+    font-size: 24px;
+    margin: 0;
+    font-weight: 600;}
+.inner-style .job-item-content h1.h4x{font-size: 22px;
+    color: var(--fourth-color);
+    font-weight: 500;
+    margin: 0px 0px 0px 20px;}
+.inner-style .job-requirements-content h1.h4x{color: #041424;
+    font-weight: 600;
+    margin: 27px 0 29px;}
+.inner-style .feature-content h1.h4x{transition: .5s;
+    padding: 35px 0 13px 0;
+    font-size: 26px;
+    color: #041424;
+    font-weight: 700;
+    
+    text-align: center;}
+.inner-style .single-feature-box:hover .feature-content h1.h4x{color: #fff;}
+.inner-style .location-content h1.h4x{color: #041424;
+    font-size: 26px;
+    font-weight: 600;
+    margin: 30px 0 13px;}
+.inner-style .mission-content h1.h4x{font-size: 42px;
+    margin: 0 0 46px;}
+.inner-style .choose-us-content h1.h4x{font-size: 24px;
+    font-weight: 600;
+    margin: 29px 0 18px;}
+.team-details-area .team-member-title h1.h4x{font-size: 36px;
+    margin: 0;}
+.team-details-area .contact-info-content h1.h4x{font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+    padding: 0 0 11px 0;
+    transition: 0.5s;}
+.team-details-area .team-details-skills h1.h4x{font-size: 36px;
+    margin: 0 0 49px;}
+.style-foure .hero-content h1.h4x{font-size: 18px;
+    text-transform: uppercase;
+    color: #ffffff;
+    font-weight: 500;
+    margin: 0 0 18px;
+    display: inline-block;
+    position: relative;
+    z-index: 1;}
+.style-foure .hero-content h1.h4x::before{position: absolute;
+    content: "";
+    height: 100%;
+    width: 100%;
+    background: url(../images/home-4/title-shape.png);
+    background-repeat: no-repeat;
+    left: -11%;}
+.style-foure .hero-content h1.h4x::after{position: absolute;
+    content: "";
+    height: 100%;
+    width: 100%;
+    background: url(../images/home-4/title-shape.png);
+    background-repeat: no-repeat;
+    right: -103%;}
+.counter-area.style-foure .counter-content h1.h4x{font-size: 22px;
+    color: #ffffff;
+    font-weight: 600;
+    
+    margin: 0;
+    margin-bottom: 9px;}
+.testimonial-area.style-foure h1.h4x.testi-date{font-size: 15px;
+    color: #686868;
+    font-weight: 400;
+    font-family: "Poppins", serif;
+    margin: 0;
+    margin-left: 44%;}
+.footer-area.style-foure .footer-widget-title h1.h4x{font-size: 24px;
+    color: #ffffff;
+    font-weight: 700;
+    font-family: "Poppins", serif;
+    margin-top: 0;
+    margin-bottom: 32px;}
+.contact-area-info .style-one.section-title h1.h4x{color: #fff;}
+@media only screen and (min-width:320px) and (max-width:767px){
+.style-one .about-icon-box-content h1.h4x{text-align: center;}
+}
+.service-area .style-one.section-title h1.h4x{color: #fff;}
+.product-section .style-one.section-title h1.h4x{color: #fff;}
+.erp-sect-cnt h1.h4x{font-size: 33px !important;
+    margin-bottom: 5px !important;}
+@media only screen and (max-width:768px){
+.breadcumb-content h1.h4x{line-height: 35px;}
+}
+@media only screen and (min-width:769px){
+.inner-style .job-item-content h1.h4x{margin: 0px 0px 0px 20px;}
+}
+.alpha-details .alpha-left h1.h4x{font-size: 20px;
+          margin-bottom: 10px;
+          color: #000;
+          font-weight: 500;}
+.service-content h1.h4x{color: var(--secondary-color);
+          font-weight: 600;
+          margin-bottom: 10px;}
+@media only screen and (min-width:320px) and (max-width:767px){
+.service-content h1.h4x{}
+.service-content h1.h4x{text-align: center;}
+}
+.blog-title h1.h4x{color: var(--secondary-color);
+          font-weight: 500;}
+/* from responsive.css */
+@media (min-width: 1300px) and (max-width: 1399px){
+.style-two.pricing-area .section-title h1.h4x{color: #fff;}
+.testimonial-area.style-foure h1.h4x.testi-date{margin-left: 94px;}
+}
+@media (min-width: 1200px) and (max-width: 1299px){
+.style-one .footer-widget-title h1.h4x{font-size: 23px;}
+.style-two.pricing-area .section-title h1.h4x{color: #fff;}
+.testimonial-area.style-foure h1.h4x.testi-date{margin-left: 94px;}
+}
+@media (min-width: 992px) and (max-width: 1199px){
+.style-one.section-title h1.h4x{font-size: 17px;
+    padding: 0 0 0 16px;}
+.style-two .feature-content h1.h4x{font-size: 22px;}
+.style-two .about-icon-box-content h1.h4x{font-size: 18px;}
+.style-two .contact-info-content h1.h4x{padding: 0 0 1px 0;}
+.style-two h1.h4x.pricing{font-size: 28px;}
+.style-two .pricing-title h1.h4x{font-size: 24px;}
+.style-two.pricing-area .section-title h1.h4x{color: #fff;}
+.style-three .service-content h1.h4x{font-size: 20px;}
+.style-three .contact-info-content h1.h4x{font-size: 16px;}
+.inner-style-one .about-text-content h1.h4x{font-size: 16px;}
+.inner-style-one .about-number h1.h4x{font-size: 20px;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    position: relative;
+    top: -5px;}
+.inner-style .service-content h1.h4x{font-size: 19px;}
+.inner-style .careers-content h1.h4x{font-size: 20px;}
+.inner-style .job-item-content h1.h4x{font-size: 19px;}
+.inner-style .feature-content h1.h4x{font-size: 20px;}
+h1.h4x.blog-details-title{font-size: 28px;}
+.testimonial-area.style-foure h1.h4x.testi-date{margin-left: 94px;}
+}
+@media (min-width: 768px) and (max-width: 991px){
+.style-one .hero-content h1.h4x{font-size: 18px;
+    margin: 0 0 14px;}
+.style-two .about-icon-box-content h1.h4x{width: 90%;
+    line-height: 32px;}
+}
+@media (min-width: 600px) and (max-width: 767px){
+.style-one .hero-content h1.h4x{font-size: 18px;
+    margin: 0 0 14px;}
+.style-two .about-icon-box-content h1.h4x{width: 70%;
+    line-height: 32px;}
+h1.h4x.services-details-title{font-size: 33px;}
+.project-details-content h1.h4x{font-size: 32px;}
+h1.h4x.blog-details-title{font-size: 23px;}
+}
+@media (min-width: 480px) and (max-width: 599px){
+.style-one .hero-content h1.h4x{font-size: 18px;
+    margin: 0 0 14px;}
+.style-two .about-icon-box-content h1.h4x{width: 64%;
+    line-height: 32px;}
+.breadcumb-content h1.h4x{font-size: 46px;
+    color: #fff;}
+h1.h4x.services-details-title{font-size: 30px;}
+.project-details-content h1.h4x{font-size: 28px;}
+.project-details-content h1.h4x{font-size: 32px;}
+h1.h4x.blog-details-title{font-size: 22px;}
+}
+@media (min-width: 320px) and (max-width: 479px){
+.style-one .hero-content h1.h4x{font-size: 18px;
+    margin: 0 0 14px;}
+.style-two .hero-content h1.h4x{margin: 0 0 0px;
+    line-height: 32px;}
+.style-two .about-icon-box-content h1.h4x{width: 100%;
+    line-height: 32px;}
+.style-two.section-title h1.h4x{font-size: 16px;
+    margin: 0 0 20px;}
+.style-three .service-content h1.h4x{font-size: 22px;
+    margin: 18px 0 0;}
+.style-three .contact-contetn h1.h4x{font-size: 25px;
+    margin: 0 0 28px;}
+.style-three .info-content h1.h4x{text-align: center;
+    font-size: 25px;}
+.breadcumb-content h1.h4x{font-size: 26px;
+    color: #fff;}
+h1.h4x.services-details-title{font-size: 19px;}
+.service-details-box-content h1.h4x{margin: 14px 0 11px;}
+.project-details-content h1.h4x{font-size: 18px;}
+.inner-style .feature-content h1.h4x{font-size: 20px;}
+h1.h4x.blog-details-title{font-size: 20px;
+    line-height: 28px;}
+.team-details-area .team-member-title h1.h4x{font-size: 29px;}
+.inner-style .mission-content h1.h4x{font-size: 26px;
+    margin: 0 0 46px;}
+.testimonial-area.style-foure h1.h4x.testi-date{margin-left: 24%;}
+}
+/* from coustom-animation.css */
+/* from slick.css */
+/* from slick.css */
+/* from product.css */
+.team-details-area .team-member-title h1.h4x{color: var(--fourth-color);}
+.team-details-area .team-member-title h1.h4x span{color: var(--primary-color);}
+
+/* homepage: two-line heading merged into one h1; second line keeps the old h1 top margin */
+.section-title h1 .h1-line2{display:block;margin-top:inherit;color:inherit;}
+
+/* width/height attributes only reserve space while loading; zero-specificity so every theme rule still wins */
+:where(img[width][height]){height:auto;}
+/* team-goals.svg has no CSS width and used to stretch to its column; keep that now it has width/height */
+.contact-right img[src$='.svg']{width:100%;}

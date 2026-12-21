@@ -1,0 +1,101 @@
+/* Styled dropdown for selects marked with data-custom-select (see assets/js/custom-select.js). */
+.gs-select {
+  --gs-accent: #0175bd;
+  --gs-accent-soft: #eaf4fb;
+  --gs-border: rgba(4, 20, 36, 0.1);
+  position: relative;
+  width: 100%;
+  font-family: Poppins, sans-serif;
+}
+
+/* The real select stays in the form for submission, but is hidden from view. */
+.gs-select .gs-select-native {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.gs-select-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  height: 60px;
+  padding: 0 18px 0 20px;
+  background: #fff;
+  border: 2px solid var(--gs-border);
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 300;
+  color: #686868;
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.gs-select-trigger:hover { border-color: rgba(1, 117, 189, 0.4); }
+.gs-select-trigger:focus { outline: none; }
+.gs-select-trigger:focus-visible,
+.gs-select.is-open .gs-select-trigger {
+  border-color: var(--gs-accent);
+  box-shadow: 0 0 0 3px rgba(1, 117, 189, 0.12);
+}
+.gs-select.has-value .gs-select-trigger { color: #1d2433; font-weight: 400; }
+
+.gs-select-value { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.gs-select-chevron {
+  flex: none;
+  font-size: 14px;
+  color: #7a8394;
+  transition: transform 0.2s, color 0.2s;
+}
+.gs-select.is-open .gs-select-chevron { transform: rotate(180deg); color: var(--gs-accent); }
+
+.gs-select-menu {
+  position: absolute;
+  z-index: 60;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: #fff;
+  border: 1px solid #e3e8f0;
+  border-radius: 10px;
+  box-shadow: 0 14px 34px rgba(13, 35, 80, 0.14);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-4px);
+  transition: opacity 0.15s, transform 0.15s, visibility 0.15s;
+}
+.gs-select.is-open .gs-select-menu { opacity: 1; visibility: visible; transform: none; }
+
+.gs-select-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0;
+  padding: 11px 14px;
+  border-radius: 7px;
+  font-size: 15px;
+  line-height: 1.3;
+  color: #1d2433;
+  cursor: pointer;
+  transition: background-color 0.12s, color 0.12s;
+}
+.gs-select-option.is-active { background: var(--gs-accent-soft); color: var(--gs-accent); }
+.gs-select-option[aria-selected="true"] { color: var(--gs-accent); font-weight: 500; }
+.gs-select-check { font-size: 16px; color: var(--gs-accent); visibility: hidden; }
+.gs-select-option[aria-selected="true"] .gs-select-check { visibility: visible; }

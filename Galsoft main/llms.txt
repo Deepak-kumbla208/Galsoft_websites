@@ -1,0 +1,38 @@
+# Galsoft Tech
+
+> Galsoft Tech is a system integration and management consulting firm offering application and technology modernization services (digital transformation, app development, cloud, DevOps, AI, data, QA, UI/UX, VR), business solutions (POS, CRM, HRMS, ERP, DBMS, IoT, blockchain) and Zero Client / Alpha Series hardware. India office: Adyar, Chennai. Contact: info@galsofttech.com
+
+## Pages
+
+- [Home](https://galsofttech.com/)
+- [About Us](https://galsofttech.com/about.html)
+- [Digital Transformation](https://galsofttech.com/digital-transformation.html)
+- [Application Development](https://galsofttech.com/application-development.html)
+- [Application Development - Web](https://galsofttech.com/application-development-web.html)
+- [Application Development - Mobile](https://galsofttech.com/application-development-mobile.html)
+- [Cloud Consulting](https://galsofttech.com/cloud-consulting.html)
+- [DevOps Consulting](https://galsofttech.com/devops-consulting.html)
+- [Big Data and Analytics](https://galsofttech.com/big-data-and-analytics.html)
+- [Artificial Intelligence](https://galsofttech.com/artificial-intelligence.html)
+- [Virtual Reality](https://galsofttech.com/virtual-reality.html)
+- [Quality Engineering](https://galsofttech.com/quality-engineering.html)
+- [Product Development](https://galsofttech.com/product-development.html)
+- [Data Science](https://galsofttech.com/data-science.html)
+- [UI/UX](https://galsofttech.com/ui-ux.html)
+- [Point of Sale (POS)](https://galsofttech.com/point-of-sale.html)
+- [Customer Relationship Management (CRM)](https://galsofttech.com/customer-relationship-management.html)
+- [Human Resource Management System (HRMS)](https://galsofttech.com/human-resource-management-system.html)
+- [Mobile Application Development (MAD)](https://galsofttech.com/mobile-application-development.html)
+- [Enterprise Resource Planning (ERP)](https://galsofttech.com/enterprise-resource-planning.html)
+- [Database Management Services (DBMS)](https://galsofttech.com/database-management-services.html)
+- [Internet of Things (IOT)](https://galsofttech.com/internet-of-things.html)
+- [Blockchain Development Services (BDS)](https://galsofttech.com/blockchain-development-services.html)
+- [Zero Client](https://galsofttech.com/zero-client.html)
+- [Alpha Series](https://galsofttech.com/alpha-series.html)
+- [Careers](https://galsofttech.com/career.html)
+- [Contact Us](https://galsofttech.com/contact.html)
+
+## Optional
+
+- [Privacy Policy](https://galsofttech.com/privacy-policy.html)
+- [Disclaimer](https://galsofttech.com/disclaimer.html)

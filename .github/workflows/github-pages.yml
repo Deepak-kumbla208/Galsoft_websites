@@ -1,6 +1,7 @@
 # Publishes the team's test links from main:
 #   https://deepak-kumbla208.github.io/Galsoft_websites/            (list of websites)
 #   https://deepak-kumbla208.github.io/Galsoft_websites/Myshopza/
+#   https://deepak-kumbla208.github.io/Galsoft_websites/Galsoft-main/
 # These are for feedback only. The live websites are hosted elsewhere and are not touched by this.
 name: GitHub Pages test links
 
@@ -10,6 +11,8 @@ on:
     paths:
       - "Myshopza/**"
       - "!Myshopza/archive/**"
+      - "Galsoft main/**"
+      - ".github/test-links/**"
       - ".github/workflows/github-pages.yml"
   # Adds a "Run workflow" button on the Actions page.
   workflow_dispatch:
@@ -48,6 +51,7 @@ jobs:
         run: |
           mkdir site
           mv Myshopza/out site/Myshopza
+          node .github/test-links/galsoft-main.mjs site/Galsoft-main
           cat > site/index.html <<'HTML'
           <!doctype html>
           <html lang="en">
@@ -58,7 +62,7 @@ jobs:
           <body style="font: 18px/1.6 system-ui, sans-serif; max-width: 40rem; margin: 3rem auto; padding: 0 1rem">
           <h1>Galsoft websites: test links</h1>
           <p>For team feedback only. These are not the live websites.</p>
-          <ul><li><a href="Myshopza/">MyShopza</a></li></ul>
+          <ul><li><a href="Myshopza/">MyShopza</a></li><li><a href="Galsoft-main/">Galsoft</a></li></ul>
           </body>
           </html>
           HTML

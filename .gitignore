@@ -37,3 +37,6 @@ dist/
 # System files
 .DS_Store
 Thumbs.db
+
+# Unused temporary copies of images
+*_tmp[0-9]*
