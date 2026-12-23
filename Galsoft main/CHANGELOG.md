@@ -3,6 +3,10 @@
 Newest first. Add a line in the same branch as the change. When it is uploaded to https://galsofttech.com, replace "not yet" with the date.
 This file is public: no passwords, hosting details or customer names.
 
+## 23 December 2026
+
+- All pages: Christmas logo at the top until 1 January 2027, then the normal logo comes back by itself. It is an animation that plays once on computers, and a still picture on phones and tablets. *Live: not yet*
+
 ## 21 December 2026
 
 - Contact page: added the full address and phone number of the Singapore office. Each office now shows its own number, instead of one "Call" row. *Live: not yet*
